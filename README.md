@@ -1,4 +1,4 @@
-##summary 
+## Summary 
  # My-work-ai-project# My AI Project
 
 My name is Dilshada Afzal. I completed the Building AI course.
